@@ -1,1 +1,1 @@
-- A alarm clock feature for Discord
+- A alarm clock feature for Discord. This feature sends pre-defined message to the channel at a specific time.
