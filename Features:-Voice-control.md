@@ -6,6 +6,12 @@ At the time, I have found a super-cool JS library by [Rei-x](https://github.com/
 
 ## Usage:
 
+- Install libraries
+```
+npm i discord-speech-recognition
+npm i @discordjs/opus
+```
+
 - The library support multiple languages. Even Vietnamese
 ```js
 const { Client } = require('discord.js');
