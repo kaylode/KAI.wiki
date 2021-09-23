@@ -30,5 +30,3 @@ client.on('speech', message=> {
     message.channel.send(message.content);
 })
 ```
-
-## Results:
