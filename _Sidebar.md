@@ -1,4 +1,4 @@
-* [Homepage](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
+* [Homepage](https://github.com/kaylode/KAI/wiki)
 * [Features](https://github.com/kaylode/KAI/wiki/Features)
     * [Customable Alarm](https://github.com/kaylode/KAI/wiki/Features:-Customable-Alarm)
     * [Wiki Search](https://github.com/kaylode/KAI/wiki/Features:-Wiki-search)
