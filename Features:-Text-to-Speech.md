@@ -9,6 +9,7 @@ pip install gTTS
 
 - Example use
 ```python
+import discord
 from gtts import gTTS
 
 # Saving the converted audio in a mp3 file
