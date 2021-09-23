@@ -6,11 +6,16 @@ Apply GPT-3 models to solve natural language processing tasks such as question a
 
 ## Usage
 
-- To use it, GPT-3 is open for Beta registration. Go to their [webpage](https://openai.com/blog/openai-api/) and join the waitlist.
-It will be free to use for around 3~4 months or until using maximum queries.
+- To use it, GPT-3 is open for Beta registration. Go to their [webpage](https://openai.com/blog/openai-api/) and join the waitlist. It will be free to use for around 3~4 months or until using maximum queries.
+
+- Install library
+```
+pip install openai
+```
 
 - Example API call
 ```python
+import openai
 model = openai.Completion
 result = model.create(
             engine="davinci",
