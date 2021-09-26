@@ -1,4 +1,4 @@
-Stream music from Youtube. You can query songs by its name or youtube url
+Stream music from Youtube. You can query songs by its name or Youtube url. The bot will search then join the voice channel and play.
 
 ## Usage
 
